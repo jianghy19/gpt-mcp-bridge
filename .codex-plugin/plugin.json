@@ -1,0 +1,36 @@
+{
+  "name": "gpt-mcp-bridge",
+  "version": "0.1.0",
+  "description": "Local concurrent MCP bridge for ChatGPT custom connectors with run-scoped read-only project packet access.",
+  "author": {
+    "name": "jianghy19"
+  },
+  "license": "MIT",
+  "keywords": [
+    "chatgpt",
+    "mcp",
+    "review",
+    "readonly",
+    "bridge"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GPT MCP Bridge",
+    "shortDescription": "Expose local review packets to ChatGPT through MCP.",
+    "longDescription": "Provides a local gpt-mcp-bridge command and Codex skill for preparing run-scoped read-only review packets, serving them through one unauthenticated tokenized MCP/SSE endpoint, and saving ChatGPT's final review back into the matching run artifact directory.",
+    "developerName": "jianghy19",
+    "category": "Productivity",
+    "capabilities": [
+      "MCP",
+      "Review",
+      "Local",
+      "CLI"
+    ],
+    "defaultPrompt": [
+      "Create a GPT MCP bridge run for this project.",
+      "Start the global local MCP bridge and give me the URL.",
+      "Use ChatGPT custom MCP to review this run packet."
+    ],
+    "brandColor": "#10A37F"
+  }
+}

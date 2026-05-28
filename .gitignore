@@ -1,0 +1,31 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local runtime state. Do not publish generated runs, registry files,
+# bridge tokens, tunnel URLs, logs, or review artifacts.
+.codex/
+.agents/
+.antigravitycli/
+state/
+runs/
+run_registry.json
+bridge_token.json
+background_watch*.log
+mcp_audit.jsonl
+response.md
+status.json
+
+# Local secrets and environment files.
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Tool caches.
+.pytest_cache/
+.mypy_cache/
+node_modules/
